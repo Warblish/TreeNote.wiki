@@ -1,10 +1,10 @@
 Welcome to the TreeNote To-Do page!
 
 GUI:
--Create an image for a ruled paper (as an option/alternative/default for the white text box)
--Create delete page button
--Create make new header button
--Create settings gear
+- Create an image for a ruled paper (as an option/alternative/default for the white text box)
+- Create delete page button
+- Create make new header button
+- Create settings gear
 -Create image for save, save as...
 -Create image for Color/Font dialog
 -Create image for export file
