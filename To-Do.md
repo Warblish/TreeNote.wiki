@@ -2,15 +2,11 @@ Welcome to the TreeNote To-Do page!
 
 GUI:
 - Create an image for a ruled paper (as an option/alternative/default for the white text box)
-- Create delete page button
 - Create make new header button
 - Create settings gear
-- Create image for save, save as...
 - Create image for Color/Font dialog
 - Create image for export file
 - Create image for print file
-- Delete menu bar and add icons instead
-- Add logo next to menu bar
 - Under menu bar, place movable, square, (some nameable) items to describe features of each page (create image for box)
 - Create image/media/other section
 
@@ -36,3 +32,9 @@ Ideas:
 - A website so people can download the installer to get the application
 - Port to Mac and Linux
 - Distribute somehow?
+
+Finished:
+- Create delete page button
+- Create image for save, save as...
+- Delete menu bar and add icons instead
+- Add logo next to menu bar
