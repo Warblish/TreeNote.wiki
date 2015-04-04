@@ -3,10 +3,6 @@ Welcome to the TreeNote To-Do page!
 GUI:
 - Create an image for a ruled paper (as an option/alternative/default for the white text box)
 - Create make new header button
-- Create settings gear
-- Create image for Color/Font dialog
-- Create image for export file
-- Create image for print file
 - Under menu bar, place movable, square, (some nameable) items to describe features of each page (create image for box)
 - Create image/media/other section
 
@@ -38,3 +34,7 @@ Finished:
 - Create image for save, save as...
 - Delete menu bar and add icons instead
 - Add logo next to menu bar
+- Create settings gear
+- Create image for Color/Font dialog
+- Create image for export file
+- Create image for print file
